@@ -1,0 +1,66 @@
+[
+  {
+    "nombre": "Quinua blanca orgánica",
+    "costo_kg_soles": 12.50,
+    "proteina_100g": 14.1,
+    "calorias_100g": 368,
+    "funcion": "Base proteica y textura",
+    "alergenos": []
+  },
+  {
+    "nombre": "Kiwicha pop",
+    "costo_kg_soles": 14.00,
+    "proteina_100g": 13.6,
+    "calorias_100g": 371,
+    "funcion": "Crocancia y volumen",
+    "alergenos": []
+  },
+  {
+    "nombre": "Cañihua tostada",
+    "costo_kg_soles": 16.00,
+    "proteina_100g": 15.2,
+    "calorias_100g": 345,
+    "funcion": "Alto hierro y sabor tostado",
+    "alergenos": []
+  },
+  {
+    "nombre": "Maca gelatinizada",
+    "costo_kg_soles": 22.00,
+    "proteina_100g": 10.2,
+    "calorias_100g": 325,
+    "funcion": "Energizante funcional",
+    "alergenos": []
+  },
+  {
+    "nombre": "Lúcuma en polvo",
+    "costo_kg_soles": 28.00,
+    "proteina_100g": 4.0,
+    "calorias_100g": 329,
+    "funcion": "Endulzante natural y aroma",
+    "alergenos": []
+  },
+  {
+    "nombre": "Cacao criollo orgánico",
+    "costo_kg_soles": 32.00,
+    "proteina_100g": 19.6,
+    "calorias_100g": 228,
+    "funcion": "Saborizante y antioxidante",
+    "alergenos": []
+  },
+  {
+    "nombre": "Harina de Tarwi",
+    "costo_kg_soles": 18.50,
+    "proteina_100g": 42.0,
+    "calorias_100g": 370,
+    "funcion": "Aislado proteico vegetal",
+    "alergenos": ["leguminosas"]
+  },
+  {
+    "nombre": "Aguaymanto deshidratado",
+    "costo_kg_soles": 35.00,
+    "proteina_100g": 6.0,
+    "calorias_100g": 308,
+    "funcion": "Acidez natural y vitamina C",
+    "alergenos": []
+  }
+]

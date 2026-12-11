@@ -1,0 +1,55 @@
+[
+  {
+    "fecha_aprobacion": "2026-12-11 06:38",
+    "producto": "AndeVita Energy Bar Proteica",
+    "costo_kg_soles": 17.35,
+    "proteina_100g": 14.33,
+    "calorias_100g": 345.1,
+    "estado_piloto": "Aprobado con Observaciones",
+    "detalle_completo": {
+      "nombre_producto": "AndeVita Energy Bar Proteica",
+      "descripcion_comercial": "Barra energética y proteica 100% natural, formulada con superalimentos andinos, libre de leguminosas y de alta densidad nutricional.",
+      "ingredientes": [
+        {
+          "nombre": "Quinua blanca orgánica",
+          "porcentaje": 40.0,
+          "costo_aporte_soles": 5.0
+        },
+        {
+          "nombre": "Kiwicha pop",
+          "porcentaje": 20.0,
+          "costo_aporte_soles": 2.8
+        },
+        {
+          "nombre": "Cañihua tostada",
+          "porcentaje": 15.0,
+          "costo_aporte_soles": 2.4
+        },
+        {
+          "nombre": "Maca gelatinizada",
+          "porcentaje": 10.0,
+          "costo_aporte_soles": 2.2
+        },
+        {
+          "nombre": "Cacao criollo orgánico",
+          "porcentaje": 10.0,
+          "costo_aporte_soles": 3.2
+        },
+        {
+          "nombre": "Aguaymanto deshidratado",
+          "porcentaje": 5.0,
+          "costo_aporte_soles": 1.75
+        }
+      ],
+      "costo_total_kg_soles": 17.35,
+      "proteina_total_100g": 14.33,
+      "calorias_total_100g": 345.1,
+      "justificacion_tecnica": "Se seleccionaron Quinua, Kiwicha y Cañihua como bases proteicas y estructurales sin incluir leguminosas (excluyendo Tarwi). Se complementa con Maca y Cacao para energía sostenida y antioxidantes, manteniendo el costo por debajo de S/ 22.0.",
+      "parametros_planta_iot": {
+        "temperatura_objetivo_c": 65.5,
+        "humedad_maxima_pct": 12.0,
+        "tiempo_proceso_min": 25
+      }
+    }
+  }
+]
